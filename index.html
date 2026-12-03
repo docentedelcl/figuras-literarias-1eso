@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recursos estilísticos · 1.º ESO</title>
+<style>
+:root{--bg:#fbf4e8;--card:#fffaf1;--ink:#3a2e2a;--mut:#7a6a62;--pk:#e8728f;--pk2:#fbd9e2;--ok:#3f9b63;--okb:#d9f0e2;--ko:#c8483f;--kob:#f8dcd9;--ln:#e3d3bd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241d1b;--card:#302725;--ink:#f3e8dc;--mut:#b8a79b;--pk:#f08aa5;--pk2:#4a2c36;--ok:#6fcf92;--okb:#254632;--ko:#ff8a80;--kob:#4d2b28;--ln:#4a3d38;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#241d1b;--card:#302725;--ink:#f3e8dc;--mut:#b8a79b;--pk:#f08aa5;--pk2:#4a2c36;--ok:#6fcf92;--okb:#254632;--ko:#ff8a80;--kob:#4d2b28;--ln:#4a3d38;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Trebuchet MS","Segoe UI",system-ui,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:2px dashed var(--ln);z-index:5;padding:10px 14px}
+.wrap{max-width:860px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+h1{font-size:1.25rem;margin:0}
+.pts{background:var(--pk);color:#fff;padding:4px 12px;border-radius:20px;font-weight:700}
+nav{display:flex;gap:6px;margin-top:8px;overflow-x:auto}
+nav button{flex:none;border:2px solid var(--ln);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:14px;font:inherit;font-size:.9rem;cursor:pointer}
+nav button.on{background:var(--pk2);border-color:var(--pk);font-weight:700}
+main{max-width:860px;margin:0 auto;padding:16px 14px 40px}
+.view{display:none}.view.on{display:block}
+.card{background:var(--card);border:2px solid var(--ln);border-radius:18px;padding:14px 16px;margin:10px 0}
+h2{margin:.2em 0 .4em}
+.btn{border:0;background:var(--pk);color:#fff;font:inherit;font-weight:700;padding:10px 18px;border-radius:14px;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--ln)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.fig{cursor:pointer;text-align:left;font:inherit;color:var(--ink)}
+.fig .e{font-size:1.6rem}.fig b{display:block;font-size:1.1rem}
+.det{display:none;margin-top:8px;font-size:.93rem}.fig.open .det{display:block}
+.ex{background:var(--pk2);border-radius:10px;padding:6px 10px;margin:6px 0;font-style:italic}
+.plan li{margin:4px 0}
+.opts{display:grid;gap:8px;margin:10px 0}.opts.g2{grid-template-columns:1fr 1fr}
+.opt{border:2px solid var(--ln);background:var(--card);color:var(--ink);padding:10px 12px;border-radius:14px;font:inherit;text-align:left;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--pk)}
+.opt.ok{background:var(--okb);border-color:var(--ok)}.opt.ko{background:var(--kob);border-color:var(--ko)}.opt.sel{background:var(--pk2);border-color:var(--pk)}
+.fb{padding:10px 12px;border-radius:12px;margin:8px 0}.fb.ok{background:var(--okb)}.fb.ko{background:var(--kob)}
+.q{font-size:1.25rem;font-style:italic;background:var(--pk2);padding:12px 14px;border-radius:14px}
+.bar{height:8px;background:var(--ln);border-radius:8px;overflow:hidden;margin-bottom:8px}.bar i{display:block;height:100%;background:var(--pk)}
+.cols{display:grid;grid-template-columns:1fr 1.6fr;gap:10px}
+.cols .opt{font-size:.9rem}.done{opacity:.55;background:var(--okb);border-color:var(--ok)}
+.shake{animation:sh .3s}@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.mut{color:var(--mut);font-size:.9rem}
+.mrow{display:grid;grid-template-columns:1fr 2fr;gap:8px;align-items:center;margin:6px 0}.slot{min-height:56px;border:2px dashed var(--pk);border-radius:12px;padding:4px;background:var(--card)}.chip{border:2px solid var(--ln);background:var(--pk2);border-radius:12px;padding:8px 10px;margin:6px 0;font-size:.9rem;cursor:grab}.slot .chip{margin:0}.chip.sel{outline:3px solid var(--pk)}.chip.ok{background:var(--okb);border-color:var(--ok)}.chip.ko{background:var(--kob);border-color:var(--ko)}.inp{border:2px solid var(--ln);background:var(--card);color:var(--ink);padding:10px 12px;border-radius:12px;font:inherit;width:100%}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="top"><h1>🖋️ Recursos estilísticos · 1.º ESO</h1><span class="pts">⭐ <span id="pts">0</span> / 40 puntos</span></div>
+<nav id="nav"></nav></div></header>
+<main>
+<section class="view" id="v-home"></section>
+<section class="view" id="v-learn"></section>
+<section class="view" id="v-match"></section>
+<section class="view" id="v-id"></section>
+<section class="view" id="v-why"></section>
+<section class="view" id="v-reto"></section>
+<section class="view" id="v-fin"></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+const F=[
+{n:"Metáfora",e:"🌙",d:"Llama a una cosa con el nombre de otra porque se parecen, sin usar “como”.",k:"se llama a una cosa con el nombre de otra porque se parecen, sin usar “como”"},
+{n:"Símil",e:"⚖️",d:"Compara dos cosas usando un nexo: como, parece, igual que, cual.",k:"se comparan dos cosas con una palabra como “como”, “parece” o “igual que”"},
+{n:"Aliteración",e:"🐍",d:"Repite uno o varios sonidos (letras) en una frase para crear un efecto sonoro.",k:"se repite el mismo sonido (letra) varias veces en la frase"},
+{n:"Paronomasia",e:"👯",d:"Junta palabras que suenan casi igual pero significan cosas distintas.",k:"hay palabras que suenan casi igual pero significan cosas distintas"},
+{n:"Anáfora",e:"🔁",d:"Repite la misma palabra o expresión al principio de varias frases o versos.",k:"se repite la misma palabra al principio de varias frases"},
+{n:"Paralelismo",e:"🪞",d:"Repite la misma estructura gramatical en varias frases, aunque cambien las palabras.",k:"las frases tienen la misma estructura, pero con palabras diferentes"},
+{n:"Hipérbaton",e:"🔀",d:"Cambia el orden normal de las palabras (sujeto, verbo, complementos).",k:"se cambia el orden habitual de las palabras de la frase"},
+{n:"Polisíndeton",e:"➕",d:"Repite muchas veces la conjunción (y, ni, o) para dar sensación de acumulación.",k:"se repite muchas veces la conjunción “y” (o “ni”, “o”)"},
+{n:"Metonimia",e:"🍷",d:"Nombra una cosa con el nombre de otra con la que tiene relación (no parecido): autor por obra, contenido por continente…",k:"se nombra una cosa con el nombre de otra relacionada con ella (autor/obra, recipiente/contenido…)"},
+{n:"Antítesis",e:"⚡",d:"Contrapone dos palabras o ideas de significado contrario.",k:"se oponen dos palabras o ideas de significado contrario"}];
+const Q=[
+[0,"Tus ojos son dos luceros.","Los ojos se identifican con luceros (estrellas) porque brillan. No aparece “como”: es metáfora."],
+[0,"El tiempo es oro.","Se llama “oro” al tiempo porque ambos son muy valiosos. No hay nexo comparativo."],
+[1,"Es rápido como un rayo.","Compara a una persona con un rayo y usa el nexo “como”: es símil."],
+[1,"Tiene la piel suave igual que la seda.","Se comparan piel y seda con “igual que”. Si se usa un nexo, es símil."],
+[2,"Suave susurra el sauce al sol.","Se repite el sonido “s” muchas veces. Se repiten sonidos, no palabras completas."],
+[2,"Tres tristes tigres tragaban trigo en un trigal.","Se repite el sonido “t” en casi todas las palabras: aliteración."],
+[3,"Entre el dicho y el hecho hay un trecho.","Dicho, hecho y trecho suenan casi igual pero significan cosas distintas."],
+[3,"Del cielo a la cima y de la cima a la sima.","Cima y sima se diferencian en una sola letra y significan cosas opuestas: paronomasia."],
+[4,"Me gusta el mar, me gusta el sol, me gusta tu risa.","“Me gusta” se repite al principio de cada parte: anáfora."],
+[4,"Cada día aprendo algo; cada día me río; cada día mejoro.","La expresión “cada día” se repite al comienzo de cada frase."],
+[5,"Tú amas la noche, yo adoro el día.","Las dos partes tienen la misma estructura (sujeto + verbo + objeto) con palabras distintas. Además “noche” y “día” se oponen, así que también es válida la antítesis.",9],
+[5,"El niño lee el libro; la niña pinta el cuadro.","No se repite ninguna palabra al principio, pero sí la estructura: paralelismo."],
+[6,"Gran susto me llevé ayer.","El orden normal sería “Me llevé un gran susto ayer”. Se ha alterado el orden: hipérbaton."],
+[6,"Ayer por la tarde, a casa de mi abuela fui.","El verbo va al final, en lugar de “Fui a casa de mi abuela”: hipérbaton."],
+[7,"Corrí y salté y grité y reí.","La conjunción “y” se repite entre todas las acciones sin necesidad: polisíndeton."],
+[7,"Tengo hambre y sed y sueño y frío.","Se repite “y” entre cada elemento en lugar de usar comas: sensación de acumulación."],
+[8,"Prefiero leer a Cervantes.","No se lee a la persona, sino sus libros: se usa el autor por la obra. Hay relación, no parecido."],
+[8,"Me he tomado dos copas.","Se bebe el contenido, no el recipiente: se nombra el recipiente por lo que contiene."],
+[9,"Tan cerca y tan lejos.","“Cerca” y “lejos” tienen significados opuestos: antítesis."],
+[9,"Hoy ríes y mañana llorarás.","Se contraponen “reír” y “llorar”, dos ideas contrarias (antítesis), y además las dos partes repiten la misma estructura: adverbio + verbo (paralelismo). Las dos respuestas son válidas.",5]
+].map(a=>({f:a[0],t:a[1],w:a[2],g:a[3]}));
+const P=["Se identifica a los ojos con luceros (estrellas) con la finalidad de indicar que brillan mucho y son muy bonitos.","Compara a la persona con el rayo con la finalidad de indicar que esa persona es muy rápida.","Repite el sonido “s” con la finalidad de imitar el sonido suave del viento moviendo las hojas del sauce.","Junta “dicho”, “hecho” y “trecho”, que suenan casi igual, con la finalidad de llamar la atención y subrayar que decir algo y hacerlo son cosas muy distintas.","Repite “me gusta” al principio con la finalidad de insistir y dar fuerza a todo lo que le gusta a quien habla.","Repite la misma estructura en las dos partes con la finalidad de dar ritmo a la frase y contraponer los gustos de dos personas.","Coloca “gran susto” al comienzo con la finalidad de destacar lo grande que fue el susto.","Repite la “y” entre las acciones con la finalidad de dar sensación de acciones seguidas, rápidas y acumuladas.","Se nombra a Cervantes con la finalidad de referirse a sus libros de forma más breve y expresiva.","Contrapone “cerca” y “lejos” con la finalidad de expresar la contradicción de algo que está muy próximo y a la vez resulta inalcanzable."];
+const $=s=>document.querySelector(s),sh=a=>[...a].sort(()=>Math.random()-.5);
+let pts=0;const add=n=>{pts+=n;$("#pts").textContent=pts};
+const V=[["home","🏠 Inicio"],["learn","📖 Aprende"],["match","🧩 Une"],["id","🔍 Identifica"],["why","🧠 ¿Por qué?"],["reto","🏆 Reto final"],["fin","🎓 Mi trabajo"]];
+const R={home,learn,match:()=>matchN(),id:()=>quiz2("id","id"),why:()=>quiz2("why","why"),reto:()=>quiz2("reto","reto"),fin:()=>finView()};
+$("#nav").innerHTML=V.map(v=>`<button data-v="${v[0]}">${v[1]}</button>`).join("");
+$("#nav").onclick=e=>{const v=e.target.dataset.v;if(v)go(v)};
+function go(v){document.querySelectorAll(".view").forEach(x=>x.classList.toggle("on",x.id=="v-"+v));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v==v));if(!(v in S)||!ST[v]){ST[v]=1;R[v]()}scrollTo(0,0)}
+function home(){$("#v-home").innerHTML=`<div class="card"><h2>¡Hola! Vamos a repasar 10 recursos estilísticos</h2><p>Sigue este recorrido y suma puntos:</p>
+<ol class="plan"><li><b>📖 Aprende</b> · qué hace cada recurso y por qué sus ejemplos lo son.</li><li><b>🧩 Une</b> · arrastra cada definición hasta su recurso.</li><li><b>🔍 Identifica</b> · ¿qué recurso aparece en cada frase?</li><li><b>🧠 ¿Por qué?</b> · elige el razonamiento correcto.</li><li><b>🏆 Reto final</b> · 10 frases para demostrar lo que sabes.</li><li><b>🎓 Mi trabajo</b> · escribe tu nombre y guarda tu trabajo en PDF para enviarlo a tu docente.</li></ol>
+<p class="mut">Cada acierto suma 1 punto: la puntuación máxima es de 40 (10 por actividad). Cada actividad solo se puede hacer una vez, ¡así que concéntrate! Las frases salen en orden distinto cada vez.</p><button class="btn" onclick="go('learn')">Empezar ➜</button></div>`}
+function learn(){$("#v-learn").innerHTML=`<p class="mut">Toca cada tarjeta para ver su definición, un ejemplo y el razonamiento.</p><div class="grid">`+F.map((f,i)=>{const q=Q.find(x=>x.f==i);return `<button class="card fig" onclick="this.classList.toggle('open')"><span class="e">${f.e}</span><b>${f.n}</b><div class="det"><p>${f.d}</p><div class="ex">“${q.t}”</div><p>💡 ${P[i]}</p></div></button>`}).join("")+`</div><button class="btn" onclick="go('match')">Siguiente: Une ➜</button>`}
+function match(r=0){const ids=r?[5,6,7,8,9]:[0,1,2,3,4];let sel=null,hits=0;const L=ids,Rt=sh(ids);
+$("#v-match").innerHTML=`<h2>🧩 Une cada recurso con su definición (${r+1}/2)</h2><div class="cols"><div class="opts" id="ml">${L.map(i=>`<button class="opt" data-i="${i}" data-s="l">${F[i].e} ${F[i].n}</button>`).join("")}</div><div class="opts" id="mr">${Rt.map(i=>`<button class="opt" data-i="${i}" data-s="r">${F[i].d}</button>`).join("")}</div></div><div id="mf"></div>`;
+$("#v-match").onclick=e=>{const b=e.target.closest(".opt");if(!b||b.classList.contains("done"))return;
+if(b.dataset.s=="l"){document.querySelectorAll("#ml .opt").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");sel=b;return}
+if(!sel)return;
+if(sel.dataset.i==b.dataset.i){sel.classList.remove("sel");sel.classList.add("done");b.classList.add("done");sel=null;add(10);if(++hits==5)$("#mf").innerHTML=`<div class="fb ok">¡Ronda completada! ${r?"":"Ahora la segunda."}</div><button class="btn" onclick="${r?"go('id')":"match(1)"}">${r?"Siguiente: Identifica ➜":"Ronda 2 ➜"}</button>`}
+else{b.classList.add("shake");setTimeout(()=>b.classList.remove("shake"),300)}}}
+function quiz(id,type){const el=$("#v-"+id),qs=sh(Q).slice(0,10);let i=0,ok=0,wrong=[];
+const t={id:"🔍 ¿Qué recurso aparece en esta frase?",why:"🧠 ¿Por qué es ese recurso? Elige el razonamiento",reto:"🏆 Reto final: sin ayudas, ¡demuestra lo que sabes!"}[type];
+function show(){const q=qs[i];let o;
+if(type=="reto")o=F.map((f,j)=>j);else if(type=="id")o=sh([q.f,...sh(F.map((f,j)=>j).filter(j=>j!=q.f)).slice(0,3)]);else o=sh([q.f,...sh(F.map((f,j)=>j).filter(j=>j!=q.f)).slice(0,2)]);
+const lab=j=>type=="why"?"Porque "+F[j].k+".":F[j].n;
+el.innerHTML=`<h2>${t}</h2><div class="bar"><i style="width:${i*10}%"></i></div><p class="mut">Frase ${i+1} de 10</p>${type=="why"?`<p><b>Ya sabemos que es ${F[q.f].n}.</b></p>`:""}<div class="q">“${q.t}”</div><div class="opts ${type=="reto"?"g2":""}">${o.map(j=>`<button class="opt" data-j="${j}">${lab(j)}</button>`).join("")}</div><div id="fb"></div>`;
+el.onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;const j=+b.dataset.j,good=j==q.f;
+if(type=="reto"){if(good)ok++;else wrong.push([q,j]);add(good?10:0);return next()}
+el.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j==q.f)x.classList.add("ok")});
+if(good){ok++;add(10)}else b.classList.add("ko");
+$("#fb").innerHTML=`<div class="fb ${good?"ok":"ko"}">${good?"✅ ¡Correcto!":"❌ No es esa."} Es <b>${F[q.f].n}</b>. ${q.w}</div><button class="btn" id="nx">${i<9?"Siguiente ➜":"Ver resultado"}</button>`;$("#nx").onclick=next}}
+function next(){if(++i<10)show();else end()}
+function end(){const nxt={id:["why","Siguiente: ¿Por qué? ➜"],why:["reto","Siguiente: Reto final ➜"],reto:["learn","Repasar las fichas"]}[type];
+el.onclick=null;el.innerHTML=`<div class="card"><h2>${ok>=9?"🏅 ¡Genial!":ok>=6?"👏 ¡Muy bien!":"💪 ¡Sigue practicando!"}</h2><p>Has acertado <b>${ok}</b> de 10.</p>${wrong.length?`<p><b>Para repasar:</b></p>`+wrong.map(w=>`<div class="fb ko">“${w[0].t}” → era <b>${F[w[0].f].n}</b> (tú pusiste ${F[w[1]].n}). ${w[0].w}</div>`).join(""):""}<button class="btn" onclick="go('${nxt[0]}')">${nxt[1]}</button> <button class="btn alt" onclick="go('${id}')">Repetir</button></div>`}
+show()}
+const S={match:null,id:null,why:null,reto:null},ST={},LOG={match:[],id:[],why:[],reto:[]};
+function setS(k,v){S[k]=Math.max(S[k]||0,v);$("#pts").textContent=Object.values(S).reduce((a,b)=>a+(b||0),0)}
+function totalHtml(){if(Object.values(S).some(v=>v===null))return"";const t=Object.values(S).reduce((a,b)=>a+b,0);return `<div class="card"><h2>🎉 ¡Lo has completado todo!</h2><p style="font-size:1.4rem">Puntuación total: <b>${t} / 40</b></p><p class="mut">Une: ${S.match}/10 · Identifica: ${S.id}/10 · ¿Por qué?: ${S.why}/10 · Reto final: ${S.reto}/10</p><button class="btn" onclick="go('fin')">📄 Guardar mi trabajo en PDF ➜</button></div>`}
+function matchN(){const el=$("#v-match"),ID=F.map((f,i)=>i);let sel=null,locked=false;
+el.innerHTML=`<h2>🧩 Une cada recurso con su definición</h2><p class="mut">Arrastra cada definición hasta el cuadro de su recurso (en el móvil: toca la definición y luego el cuadro). Pulsa Comprobar al terminar.</p><div>${sh(ID).map(i=>`<div class="mrow"><b>${F[i].e} ${F[i].n}</b><div class="slot" data-i="${i}"></div></div>`).join("")}</div><h3>Definiciones</h3><div id="pool">${sh(ID).map(i=>`<div class="chip" draggable="true" data-i="${i}">${F[i].d}</div>`).join("")}</div><div id="mf"></div><button class="btn" id="chk">Comprobar</button>`;
+const pool=el.querySelector("#pool"),mf=el.querySelector("#mf");
+el.querySelectorAll(".chip").forEach(c=>{c.ondragstart=()=>{sel=c};c.onclick=e=>{if(locked)return;e.stopPropagation();el.querySelectorAll(".chip").forEach(x=>x.classList.remove("sel"));if(sel===c)sel=null;else{sel=c;c.classList.add("sel")}}});
+el.querySelectorAll(".slot").forEach(s=>{const put=()=>{if(locked||!sel)return;const old=s.firstElementChild;if(old&&old!==sel)pool.appendChild(old);s.appendChild(sel);sel.classList.remove("sel");sel=null};s.ondragover=e=>e.preventDefault();s.ondrop=e=>{e.preventDefault();put()};s.onclick=put});
+pool.ondragover=e=>e.preventDefault();pool.ondrop=pool.onclick=e=>{e.preventDefault();if(!locked&&sel&&e.target===pool){pool.appendChild(sel);sel.classList.remove("sel");sel=null}};
+el.querySelector("#chk").onclick=function(){const sl=[...el.querySelectorAll(".slot")];if(sl.some(s=>!s.firstElementChild)){mf.innerHTML=`<div class="fb ko">Faltan definiciones por colocar.</div>`;return}
+locked=true;let n=0,bad=[];sl.forEach(s=>{const c=s.firstElementChild,g=c.dataset.i==s.dataset.i;c.classList.add(g?"ok":"ko");c.draggable=false;LOG.match.push({i:+s.dataset.i,j:+c.dataset.i,good:g});if(g)n++;else bad.push(s.dataset.i)});setS("match",n);this.style.display="none";
+mf.innerHTML=`<div class="fb ${n==10?"ok":"ko"}">Has acertado ${n} de 10.</div>`+bad.map(i=>`<div class="fb ko"><b>${F[i].n}</b>: ${F[i].d}</div>`).join("")+totalHtml()+`<button class="btn" onclick="go('id')">Siguiente: Identifica ➜</button>`}}
+function quiz2(id,type){const el=$("#v-"+id),qs=sh(Q).slice(0,10),ID=F.map((f,j)=>j);let i=0,ok=0,wrong=[],pick=null;
+const nm=q=>F[q.f].n+(q.g!=null?" (y también "+F[q.g].n+")":""),hit=(q,j)=>j==q.f||j==q.g;
+const t={id:"🔍 ¿Qué recurso aparece en esta frase?",why:"🧠 ¿Por qué es ese recurso? Elige el razonamiento",reto:"🏆 Reto final: sin ayudas, ¡demuestra lo que sabes!"}[type];
+function show(){const q=qs[i];pick=null;let o=ID;if(type!="reto"){const b=[q.f];if(q.g!=null)b.push(q.g);o=sh([...b,...sh(ID.filter(j=>!b.includes(j))).slice(0,(type=="id"?4:3)-b.length)])}
+el.innerHTML=`<h2>${t}</h2><div class="bar"><i style="width:${i*10}%"></i></div><p class="mut">Frase ${i+1} de 10</p>${type=="why"?`<p><b>Ya sabemos que es ${nm(q)}.</b></p>`:""}<div class="q">“${q.t}”</div><div class="opts ${type=="reto"?"g2":""}">${o.map(j=>`<button class="opt" data-j="${j}">${type=="why"?"Porque "+F[j].k+".":F[j].n}</button>`).join("")}</div><div id="fb"></div><button class="btn" id="nx" style="display:none">${i<9?"Siguiente ➜":"Ver resultado"}</button>`;
+const nx=el.querySelector("#nx"),fb=el.querySelector("#fb"),ops=el.querySelectorAll(".opt");
+nx.onclick=()=>{if(++i<10)show();else end()};
+ops.forEach(b=>b.onclick=()=>{
+const j=+b.dataset.j,good=hit(q,j);ops.forEach(x=>{x.disabled=true;if(hit(q,+x.dataset.j))x.classList.add("ok")});LOG[id].push({q,j,good});if(good)ok++;else{b.classList.add("ko");wrong.push([q,j])}
+fb.innerHTML=`<div class="fb ${good?"ok":"ko"}">${good?"✅ ¡Correcto!":"❌ No es esa."} Es <b>${nm(q)}</b>. ${q.w}</div>`;nx.style.display=""})}
+function end(){const nxt={id:["why","Siguiente: ¿Por qué? ➜"],why:["reto","Siguiente: Reto final ➜"],reto:["learn","Repasar las fichas"]}[type];setS(id,ok);
+el.innerHTML=`<div class="card"><h2>${ok>=9?"🏅 ¡Genial!":ok>=6?"👏 ¡Muy bien!":"💪 ¡Sigue practicando!"}</h2><p>Has acertado <b>${ok}</b> de 10.</p>${wrong.length?`<p><b>Para repasar:</b></p>`+wrong.map(w=>`<div class="fb ko">“${w[0].t}” → era <b>${nm(w[0])}</b> (tú pusiste ${F[w[1]].n}). ${w[0].w}</div>`).join(""):""}<button class="btn" onclick="go('${nxt[0]}')">${nxt[1]}</button></div>`+totalHtml()}
+show()}
+const nmq=q=>F[q.f].n+(q.g!=null?' (y también '+F[q.g].n+')':'');
+function makePdf(nom,ape,tot){const doc=new window.jspdf.jsPDF({unit:'mm',format:'a4'});let y=20;const OK=[40,140,80],KO=[200,60,50],GR=[110,110,110],BK=[0,0,0];
+const cl=s=>String(s).replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/[–—]/g,'-').replace(/[^\u0020-\u00FF]/g,'');
+const ln=(s,z,b,c,x)=>{x=x||20;doc.setFont('helvetica',b?'bold':'normal');doc.setFontSize(z);const k=c||BK;doc.setTextColor(k[0],k[1],k[2]);doc.splitTextToSize(cl(s),190-x).forEach(l=>{if(y>280){doc.addPage();y=20}doc.text(l,x,y);y+=z*.42+1.4})};
+ln('Recursos estilísticos · 1.º ESO',18,1);ln('Mi trabajo',13,0,GR);y+=3;ln('Alumno/a: '+nom+' '+ape,12,1);ln('Fecha: '+new Date().toLocaleDateString('es-ES'),11);ln('Puntuación total: '+tot+' / 40',14,1,OK);
+const sec=(t,k,f)=>{y+=5;ln(t+' ('+S[k]+'/10)',14,1);y+=1;LOG[k].forEach((e,n)=>{f(e,n);y+=1})};
+sec('Une cada recurso con su definición','match',(e,n)=>{ln((n+1)+'. '+F[e.i].n,11,1);ln('Tu definición: '+F[e.j].d,10,0,e.good?OK:KO,24);if(!e.good)ln('Definición correcta: '+F[e.i].d,10,0,GR,24)});
+const qz=(e,n,w)=>{ln((n+1)+'. “'+e.q.t+'”',11,1);ln('Tu respuesta: '+(w?'Porque '+F[e.j].k+'.':F[e.j].n)+' - '+(e.good?'Correcto':'Incorrecto'),10,0,e.good?OK:KO,24);if(!e.good)ln('Respuesta correcta: '+nmq(e.q),10,0,GR,24);ln('Explicación: '+e.q.w,10,0,GR,24)};
+sec('Identifica el recurso','id',(e,n)=>qz(e,n,0));sec('¿Por qué es ese recurso?','why',(e,n)=>qz(e,n,1));sec('Reto final','reto',(e,n)=>qz(e,n,0));return doc}
+function finView(){const el=$('#v-fin');
+if(Object.values(S).some(v=>v===null)){el.innerHTML=`<div class='card'><h2>🎓 Mi trabajo</h2><p>Termina las cuatro actividades (Une, Identifica, ¿Por qué? y Reto final) para poder guardar tu trabajo en PDF.</p></div>`;return}
+const tot=Object.values(S).reduce((a,b)=>a+b,0);
+el.innerHTML=`<div class='card'><h2>🎉 ¡Lo has completado todo!</h2><p style='font-size:1.4rem'>Puntuación total: <b>${tot} / 40</b></p><p class='mut'>Une: ${S.match}/10 · Identifica: ${S.id}/10 · ¿Por qué?: ${S.why}/10 · Reto final: ${S.reto}/10</p><p>Escribe tu nombre y apellidos para guardar tu trabajo:</p><div class='opts'><input class='inp' id='nom' placeholder='Nombre' autocomplete='off'><input class='inp' id='ape' placeholder='Apellidos' autocomplete='off'></div><button class='btn' id='pdf'>📄 Guardar mi trabajo en PDF</button><div id='pf'></div><p class='mut'>Cuando se descargue, envía el PDF a tu docente por correo.</p></div>`;
+const pf=el.querySelector('#pf'),msg=(c,t)=>{pf.innerHTML=`<div class='fb ${c}'>${t}</div>`};
+el.querySelector('#pdf').onclick=async()=>{const nom=el.querySelector('#nom').value.trim(),ape=el.querySelector('#ape').value.trim();
+if(!nom||!ape)return msg('ko','Escribe tu nombre y tus apellidos.');
+if(!window.jspdf)return msg('ko','No se ha podido preparar el PDF. Haz una captura de pantalla de esta página.');
+try{const d=(typeof claude!=='undefined'&&claude.use)?await claude.use('downloads'):{save:async o=>makePdf(nom,ape,tot).save(o.filename)};if(!d)return msg('ko','Aquí no se puede descargar. Haz una captura de pantalla de esta página.');
+const fn=('Recursos estilisticos '+nom+' '+ape).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\w ]/g,'')+'.pdf';
+await d.save({filename:fn,data:makePdf(nom,ape,tot).output('blob')});msg('ok','✅ PDF guardado. Ahora envíalo por correo a tu docente.')}catch(e){msg('ko',e&&e.code=='declined'?'Has cancelado la descarga. Pulsa de nuevo el botón para guardarlo.':'No se ha podido guardar el PDF. Inténtalo de nuevo o haz una captura de pantalla.')}}}
+go("home");
+</script>
+</body>
+</html>
